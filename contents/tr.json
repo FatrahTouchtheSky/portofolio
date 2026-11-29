@@ -44,6 +44,19 @@
         },
         {
             "id": "3",
+            "title": "Ship Manuevering Simulator",
+            "category": "Sitem Simulasi Android",
+            "year": "2025",
+            "description": "Bertanggung jawab dalam mengembangkan sistem simulasi berbasis Android untuk manuver kapal tunda (tugboat) tipe ASD/SRP, dengan memanfaatkan Unity Engine dan bahasa pemrograman C# sebagai sarana pengujian bagi calon awak kapal baru di PT Intan Sejahtera Utama (ISMA) Makassar.\n\nMengembangkan antarmuka pengguna (UI) interaktif untuk perangkat seluler, yang mencakup kendali kemudi, tuas gas mesin, indikator RPM, kompas navigasi, dan radar maritim.\n\nMengintegrasikan sistem dengan REST API menggunakan UnityWebRequest dan JSON untuk mendukung autentikasi pengguna, sinkronisasi progres tes, serta pengiriman hasil penilaian ke sistem backend perusahaan.\n\nMelakukan pengujian fungsional dan debugging terhadap mekanisme simulasi, interaksi UI, serta komunikasi data antara aplikasi dan server.",
+            "image": "/projects/project7.png",
+            "stack": [
+                "Unity",
+                "C#",
+                "Figma"
+            ]
+        },
+        {
+            "id": "4",
             "title": "Automatic Gate System",
             "category": "Internet of Things",
             "year": "2025",
@@ -61,7 +74,7 @@
             ]
         },
         {
-            "id": "4",
+            "id": "5",
             "title": "Parking Slot Detection",
             "category": "Computer Vision",
             "year": "2026",
@@ -76,7 +89,7 @@
             ]
         },
         {
-            "id": "5",
+            "id": "6",
             "title": "Sannangki",
             "category": "Internet of Things",
             "year": "2025",
@@ -93,7 +106,7 @@
             ]
         },
         {
-            "id": "6",
+            "id": "7",
             "title": "First Aid App",
             "category": "Augmented Reality",
             "year": "2024",
@@ -108,7 +121,7 @@
             ]
         },
         {
-            "id": "7",
+            "id": "8",
             "title": "Web UKMSenior",
             "category": "Pengembangan Web",
             "year": "2023",
@@ -122,7 +135,7 @@
             ]
         },
         {
-            "id": "8",
+            "id": "9",
             "title": "Gufo",
             "category": "Animasi 3D",
             "year": "2023",
@@ -135,7 +148,7 @@
             ]
         },
         {
-            "id": "9",
+            "id": "10",
             "title": "Ke-Rent",
             "category": "UI/UX",
             "year": "2023",
