@@ -44,7 +44,7 @@
         },
         {
             "id": "3",
-            "title": "Ship Manuevering Simulator",
+            "title": "Ship Maneuvering Simulator",
             "category": "Sitem Simulasi Android",
             "year": "2025",
             "description": "Bertanggung jawab dalam mengembangkan sistem simulasi berbasis Android untuk manuver kapal tunda (tugboat) tipe ASD/SRP, dengan memanfaatkan Unity Engine dan bahasa pemrograman C# sebagai sarana pengujian bagi calon awak kapal baru di PT Intan Sejahtera Utama (ISMA) Makassar.\n\nMengembangkan antarmuka pengguna (UI) interaktif untuk perangkat seluler, yang mencakup kendali kemudi, tuas gas mesin, indikator RPM, kompas navigasi, dan radar maritim.\n\nMengintegrasikan sistem dengan REST API menggunakan UnityWebRequest dan JSON untuk mendukung autentikasi pengguna, sinkronisasi progres tes, serta pengiriman hasil penilaian ke sistem backend perusahaan.\n\nMelakukan pengujian fungsional dan debugging terhadap mekanisme simulasi, interaksi UI, serta komunikasi data antara aplikasi dan server.",
