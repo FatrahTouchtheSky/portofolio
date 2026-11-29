@@ -67,20 +67,12 @@
                 "featured": true
             },
             {
-                "name": "ASP.NET",
-                "icon": "/stack/aspnet.svg"
-            },
-            {
                 "name": "C#",
                 "icon": "/stack/csharp.svg"
             },
             {
                 "name": "Python",
                 "icon": "/stack/python.svg"
-            },
-            {
-                "name": "Discord.js",
-                "icon": "/stack/discordjs.svg"
             },
             {
                 "name": "Django",
@@ -109,8 +101,24 @@
                 "icon": "/stack/git.svg"
             },
             {
+                "name": "Unity",
+                "icon": "/stack/unity.svg"
+            },
+            {
                 "name": "Vercel",
                 "icon": "/stack/vercel.svg"
+            },
+            {
+                "name": "Figma",
+                "icon": "/stack/figma.svg"
+            },
+            {
+                "name": "Adobe Illustrator",
+                "icon": "/stack/ai.svg"
+            },
+            {
+                "name": "Adobe Premiere Pro",
+                "icon": "/stack/pr.svg"
             }
         ]
     }
