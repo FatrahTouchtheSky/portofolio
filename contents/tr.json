@@ -77,7 +77,7 @@
             "id": "5",
             "title": "Parking Slot Detection",
             "category": "Computer Vision",
-            "year": "2026",
+            "year": "2025",
             "description": "Prototipe sistem deteksi ketersediaan slot parkir secara real-time yang dikembangkan menggunakan computer vision YOLOv8 dan OpenCV untuk mendeteksi dan mengklasifikasikan slot parkir secara otomatis sebagai terisi atau tersedia. Sistem memproses feed kamera langsung untuk memantau kondisi slot parkir, menyajikan hasil deteksi real-time dengan indikator visual guna meningkatkan efisiensi pengelolaan parkir.\n\nPrototipe ini mengintegrasikan indikator LED berbasis perangkat keras, dengan lampu merah untuk slot terisi dan lampu hijau untuk slot yang tersedia, serta dashboard pemantauan berbasis web. Integrasi ini memungkinkan pengguna memantau ketersediaan parkir dari jarak jauh sekaligus menunjukkan potensi perpaduan computer vision, otomasi perangkat keras, dan teknologi web dalam solusi parkir pintar.",
             "image": "/projects/parkir.jpg",
             "demo": "https://youtu.be/YHWnKS2DNkw",
